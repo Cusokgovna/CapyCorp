@@ -1,8 +1,256 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FalseAlibi — Privacy Policy</title>
-<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:640px;margin:48px auto;padding:0 16px;line-height:1.6;color:#2a2420;background:#fff}h1{font-size:1.6rem}ul{padding-left:1.2rem}a{color:#8a2b22}</style></head>
-<body><h1>FalseAlibi by RADiation Team</h1>
-<ul><li><a href="privacy.html">Privacy Policy</a> · <a href="privacy-ru.html">Политика конфиденциальности</a></li></ul>
-<p>Contact / Контакт: <a href="mailto:radiationsupport@gmail.com">radiationsupport@gmail.com</a></p>
-</body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FalseAlibi — press kit</title>
+  <meta name="description" content="FalseAlibi: a noir social deduction game for 3–10 players. One of the detectives is the killer. Windows, in development.">
+  <meta property="og:title" content="FalseAlibi">
+  <meta property="og:description" content="A noir social deduction game for 3–10 players. One of the detectives is the killer.">
+  <meta property="og:image" content="https://cusokgovna.github.io/CapyCorp/falsealibi/press/header_capsule.jpg">
+  <meta name="theme-color" content="#110e0c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #110e0c;
+      --bg-2: #1a1512;
+      --card: #201a16;
+      --line: #3a2f27;
+      --paper: #ece3d0;
+      --text: #ddd3c0;
+      --muted: #a89a85;
+      --red: #b3282d;
+      --red-hi: #d8434a;
+      --brass: #c9a35a;
+      --type: "Special Elite", "Courier New", monospace;
+      --serif: "Lora", Georgia, "Times New Roman", serif;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: var(--serif); font-size: 17px; line-height: 1.65;
+      overflow-x: hidden;
+    }
+    img, video { max-width: 100%; height: auto; display: block; }
+    a { color: var(--brass); text-underline-offset: 3px; }
+    a:hover { color: var(--paper); }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+
+    /* Header */
+    .hero {
+      position: relative; min-height: min(78vh, 640px);
+      display: flex; align-items: flex-end; justify-content: center;
+      padding: 96px 16px 48px; text-align: center;
+      background:
+        linear-gradient(180deg, rgba(17,14,12,.25) 0%, rgba(17,14,12,.35) 45%, rgba(17,14,12,.92) 85%, var(--bg) 100%),
+        url("press/hero.jpg") center 30% / cover no-repeat var(--bg);
+    }
+    .hero-inner { max-width: 900px; width: 100%; }
+    .logo { width: min(720px, 100%); margin: 0 auto 18px; filter: drop-shadow(0 6px 18px rgba(0,0,0,.7)); }
+    .tagline {
+      font-family: var(--type); color: var(--paper); font-size: clamp(20px, 3.4vw, 30px);
+      line-height: 1.3; margin: 0 0 12px; text-shadow: 0 2px 10px #000;
+    }
+    .tagline em { color: var(--red-hi); font-style: normal; }
+    .oneliner {
+      display: inline-block; margin: 0; padding: 6px 14px;
+      font-family: var(--type); font-size: clamp(14px, 2vw, 16px); letter-spacing: .02em;
+      color: var(--paper); background: rgba(17,14,12,.72); border: 1px solid var(--line);
+    }
+    .hero-cta { margin-top: 22px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-block; font-family: var(--type); font-size: 17px; text-decoration: none;
+      padding: 12px 22px; border: 2px solid var(--red); color: var(--paper); background: var(--red);
+      box-shadow: 0 4px 0 #6d1518; transition: transform .08s, background .15s;
+    }
+    .btn:hover { background: var(--red-hi); border-color: var(--red-hi); color: #fff; transform: translateY(-1px); }
+    .btn.ghost { background: rgba(17,14,12,.6); border-color: var(--paper); box-shadow: none; }
+    .btn.ghost:hover { background: var(--paper); color: var(--bg); }
+
+    /* Layout */
+    main { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+    section { padding: 44px 0; border-top: 1px solid var(--line); }
+    section:first-of-type { border-top: 0; }
+    h2 {
+      font-family: var(--type); font-weight: 400; color: var(--paper);
+      font-size: clamp(24px, 4vw, 32px); line-height: 1.2; margin: 0 0 20px;
+      display: flex; align-items: center; gap: 14px;
+    }
+    h2::after { content: ""; flex: 1; height: 2px; background: linear-gradient(90deg, var(--red), transparent); }
+    h3 { font-family: var(--type); font-weight: 400; color: var(--paper); font-size: 20px; margin: 0 0 10px; }
+    p { margin: 0 0 14px; }
+    .lead { font-size: 19px; color: var(--paper); font-style: italic; border-left: 3px solid var(--red); padding-left: 16px; }
+
+    /* Video */
+    .video-frame { background: #000; border: 1px solid var(--line); box-shadow: 0 18px 40px rgba(0,0,0,.6); }
+    .video-frame video { width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
+    .caption { color: var(--muted); font-size: 15px; margin-top: 10px; }
+
+    /* Features */
+    .features { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+    .features li { background: var(--card); border: 1px solid var(--line); padding: 18px 18px 16px; position: relative; }
+    .features li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--red); }
+    .features li.wide { grid-column: 1 / -1; }
+    .features strong { display: block; font-family: var(--type); font-weight: 400; color: var(--paper); font-size: 18px; margin-bottom: 6px; }
+
+    /* Screenshots */
+    .shots { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+    .shots a { display: block; border: 1px solid var(--line); background: #000; overflow: hidden; }
+    .shots img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .25s, opacity .25s; opacity: .92; }
+    .shots a:hover img { transform: scale(1.03); opacity: 1; }
+    .shots figure { margin: 0; }
+    .shots figcaption { font-size: 14px; color: var(--muted); padding: 6px 2px 0; }
+
+    /* Fact sheet + build */
+    .two { display: grid; gap: 28px; grid-template-columns: 1fr; }
+    @media (min-width: 820px) { .two { grid-template-columns: 1fr 1fr; } }
+    .facts { width: 100%; border-collapse: collapse; font-size: 16px; }
+    .facts th, .facts td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px dashed var(--line); }
+    .facts th { font-family: var(--type); font-weight: 400; color: var(--muted); width: 38%; padding-right: 12px; }
+    .facts td { color: var(--paper); }
+    .card { background: var(--paper); color: #2a2420; padding: 22px 20px; box-shadow: 0 14px 30px rgba(0,0,0,.5); transform: rotate(-.4deg); }
+    .card h3 { color: #2a2420; }
+    .card ol { margin: 14px 0 10px; padding-left: 1.3em; }
+    .card li { margin: 6px 0; }
+    .card .small { font-size: 15px; color: #5a4c40; margin: 0; }
+    .card .btn { width: 100%; text-align: center; }
+
+    /* Contact + footer */
+    .contact p { font-size: 18px; }
+    .contact a.mail { font-family: var(--type); font-size: clamp(18px, 3vw, 22px); color: var(--paper); overflow-wrap: anywhere; }
+    .assets { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 0; margin: 10px 0 0; list-style: none; font-size: 15px; }
+    footer { border-top: 1px solid var(--line); margin-top: 20px; padding: 26px 16px 40px; text-align: center; color: var(--muted); font-size: 15px; }
+    footer p { margin: 6px 0; }
+    .unity { display: inline-block; font-family: var(--type); color: var(--paper); border: 1px solid var(--muted); padding: 4px 12px; margin-bottom: 8px; letter-spacing: .04em; }
+
+    @media (max-width: 520px) {
+      body { font-size: 16px; }
+      .hero { min-height: 0; padding: 120px 16px 36px; background-image:
+        linear-gradient(180deg, rgba(17,14,12,.15) 0%, rgba(17,14,12,.55) 50%, var(--bg) 100%),
+        url("press/hero_small.jpg"); background-position: 22% 0; background-size: auto 380px; }
+      .shots { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .shots figcaption { font-size: 13px; }
+      .btn { font-size: 16px; padding: 12px 16px; }
+      .facts th { width: 42%; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <h1 style="margin:0"><img class="logo" src="press/logo.png" srcset="press/logo_640.png 640w, press/logo.png 1280w" sizes="(max-width: 760px) 92vw, 720px" width="1280" height="192" alt="FalseAlibi"></h1>
+    <p class="tagline">One of the detectives is the killer. <em>Who is lying?</em></p>
+    <p class="oneliner">A noir social deduction game for 3–10 players · Windows · In development</p>
+    <div class="hero-cta">
+      <a class="btn" href="#BUILD_LINK">Download the playable build (Windows, v0.2.1)</a>
+      <a class="btn ghost" href="#video">Watch the video</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section id="video" aria-labelledby="h-video">
+    <h2 id="h-video">The game in action</h2>
+    <div class="video-frame">
+      <video controls preload="metadata" playsinline poster="press/video_poster.jpg" width="1280" height="720">
+        <source src="press/FalseAlibi_Fellowship_EN.mp4" type="video/mp4">
+        Your browser cannot play this video. <a href="press/FalseAlibi_Fellowship_EN.mp4">Download the MP4</a>.
+      </video>
+    </div>
+    <p class="caption">79 seconds, cut entirely from in-game footage, with English titles.</p>
+  </section>
+
+  <section id="about" aria-labelledby="h-about">
+    <h2 id="h-about">About</h2>
+    <p class="lead">FalseAlibi is a 1930s social deduction game for 3–10 players. One detective is the killer and investigates alongside everyone, quietly destroying and forging evidence. Players catch them with forensics, not guesses: eight visible traits, a lab, fingerprints, voiced witnesses. Every killer action looks exactly like a detective's. Every case is generated and checked to be provable, and after the verdict a full Reconstruction shows everything the killer did.</p>
+    <p>FalseAlibi is a hardcore social deduction game set in the 1930s, for 3 to 10 players. One of the detectives is the killer, and they investigate the case alongside everyone else, quietly destroying and forging the evidence that points to them.</p>
+    <p>Players catch the killer with forensics, not by guessing. Every player has eight visible traits: height, gait, handedness, coat colour, shoes, an injury, smoking and a cough (the cough can be heard). Cigarette ends, blood, footprints and fingerprints can be collected, analysed in a lab and matched against those traits. Detectives work with a magnifier, a UV lamp, fingerprint powder with a print archive, and a camera. Witnesses give vague, voiced statements, and they can be bribed. Each player keeps a private notebook that no one else ever sees; the shared evidence board is anonymous.</p>
+    <p>A match takes about 30 minutes: 19 minutes of investigation, one meeting, an open vote, then the Reconstruction. It can be played online with friends or alone with bots.</p>
+  </section>
+
+  <section id="features" aria-labelledby="h-features">
+    <h2 id="h-features">Key features</h2>
+    <ul class="features">
+      <li><strong>The killer is one of you</strong>One of the detectives is the killer. They investigate alongside everyone else, quietly destroying and forging the evidence that points to them.</li>
+      <li><strong>Forensics, not guessing</strong>Eight visible traits on every player: height, gait, handedness, coat colour, shoes, an injury, smoking and a cough. Cigarette ends, blood, footprints and fingerprints are analysed in a lab and matched against them.</li>
+      <li><strong>A detective's kit</strong>Magnifier, UV lamp, fingerprint powder with a print archive, and a camera. Witnesses give vague, voiced statements, and they can be bribed.</li>
+      <li><strong>Secrecy is a system</strong>Every killer action has a detective twin with the same pose, duration and visible result. You cannot spot the killer by what they do, only by what the evidence says.</li>
+      <li><strong>Every case is generated</strong>The generator places the evidence, the witnesses and the false leads, then checks that the case can be proven. In a run of 12,800 generated cases, none was unprovable.</li>
+      <li><strong>The Reconstruction</strong>After the verdict, a full replay of the match shows everything the killer did, where and when. The group finally sees how it was done.</li>
+      <li class="wide"><strong>Private notebook, anonymous board</strong>Each player keeps a notebook no one else ever sees; the shared evidence board is anonymous. One meeting, one open vote.</li>
+    </ul>
+  </section>
+
+  <section id="screenshots" aria-labelledby="h-shots">
+    <h2 id="h-shots">Screenshots</h2>
+    <div class="shots">
+      <figure><a href="press/screens/01_body_in_the_study.jpg"><img src="press/screens/01_body_in_the_study_thumb.jpg" width="640" height="360" loading="lazy" alt="The body in the study of the mansion, with the game's interface"></a><figcaption>The body in the study</figcaption></figure>
+      <figure><a href="press/screens/02_witness_bar.jpg"><img src="press/screens/02_witness_bar_thumb.jpg" width="640" height="360" loading="lazy" alt="Questioning a witness in the bar"></a><figcaption>A witness in the bar</figcaption></figure>
+      <figure><a href="press/screens/03_field_laboratory_bar.jpg"><img src="press/screens/03_field_laboratory_bar_thumb.jpg" width="640" height="360" loading="lazy" alt="The field laboratory analysing a sample"></a><figcaption>The field laboratory</figcaption></figure>
+      <figure><a href="press/screens/04_notebook_traits.jpg"><img src="press/screens/04_notebook_traits_thumb.jpg" width="640" height="360" loading="lazy" alt="The private notebook with the traits page"></a><figcaption>The notebook: traits page</figcaption></figure>
+      <figure><a href="press/screens/05_shared_board.jpg"><img src="press/screens/05_shared_board_thumb.jpg" width="640" height="360" loading="lazy" alt="The anonymous shared evidence board"></a><figcaption>The shared evidence board</figcaption></figure>
+      <figure><a href="press/screens/06_dressing_room_theatre.jpg"><img src="press/screens/06_dressing_room_theatre_thumb.jpg" width="640" height="360" loading="lazy" alt="A dressing room in the theatre"></a><figcaption>The theatre dressing room</figcaption></figure>
+      <figure><a href="press/screens/07_reconstruction_ghosts.jpg"><img src="press/screens/07_reconstruction_ghosts_thumb.jpg" width="640" height="360" loading="lazy" alt="The Reconstruction replays the players as ghosts"></a><figcaption>The Reconstruction</figcaption></figure>
+      <figure><a href="press/screens/08_reconstruction_map_theatre.jpg"><img src="press/screens/08_reconstruction_map_theatre_thumb.jpg" width="640" height="360" loading="lazy" alt="The Reconstruction map of the theatre with the match timeline"></a><figcaption>Reconstruction map and timeline</figcaption></figure>
+    </div>
+    <p class="caption">Click a screenshot for the full 1920×1080 image.</p>
+  </section>
+
+  <section id="facts" aria-labelledby="h-facts">
+    <h2 id="h-facts">Fact sheet &amp; playable build</h2>
+    <div class="two">
+      <table class="facts">
+        <tbody>
+          <tr><th scope="row">Developer</th><td>RADiation (team of two, Kazakhstan)</td></tr>
+          <tr><th scope="row">Engine</th><td>Unity 6</td></tr>
+          <tr><th scope="row">Platform</th><td>Windows (Steam, planned)</td></tr>
+          <tr><th scope="row">Players</th><td>3–10 online, or solo with bots</td></tr>
+          <tr><th scope="row">Match length</th><td>About 30 minutes</td></tr>
+          <tr><th scope="row">Languages</th><td>English, Russian</td></tr>
+          <tr><th scope="row">Release</th><td>Planned Dec 2027 – Feb 2028</td></tr>
+          <tr><th scope="row">Price</th><td>$5 (planned)</td></tr>
+          <tr><th scope="row">Status</th><td>Playable build v0.2.1</td></tr>
+        </tbody>
+      </table>
+
+      <div class="card" id="build">
+        <h3>Play it alone, no account needed</h3>
+        <a class="btn" href="#BUILD_LINK">Download the playable build (Windows, v0.2.1)</a>
+        <ol>
+          <li>Unzip and run <b>FalseAlibi.exe</b> (Windows, 64-bit). No account and no internet needed for solo play.</li>
+          <li>Main menu &gt; <b>PLAY</b> &gt; <b>Play with bots</b>. This starts a match on your PC with two bots.</li>
+          <li>In the police precinct press <b>Esc</b>: add or remove bots (up to 10 players), choose the case location, then press <b>Start the investigation</b>.</li>
+          <li>Your role is random: detective or killer. Bots look for clues, take fingerprints, question witnesses and vote on their own.</li>
+        </ol>
+        <p class="small">Optional: LEARN &gt; Basic training teaches every tool in about 10 minutes, with a voiced instructor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact">Contact</h2>
+    <p>Press, questions and feedback: <a class="mail" href="mailto:radiationsupport@gmail.com">radiationsupport@gmail.com</a></p>
+    <ul class="assets">
+      <li><a href="press/logo.png">Logo (PNG, transparent)</a></li>
+      <li><a href="press/header_capsule.jpg">Key art (920×430)</a></li>
+      <li><a href="press/FalseAlibi_Fellowship_EN.mp4">Video (MP4, 720p)</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <p class="unity">Made with Unity</p>
+  <p>© 2026 RADiation · <a href="privacy.html">Privacy policy</a> · <a href="privacy-ru.html" lang="ru">Политика конфиденциальности</a></p>
+</footer>
+
+</body>
+</html>
